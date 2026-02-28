@@ -1,0 +1,62 @@
+{
+  "spreadsheet": {
+    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsLsJ3BOVN91pmojXO1EjXjy0snIOPRtVLJBcCOxOd9N-Qlsvy7gVQOrbGK4NSAsW3Kvrr3yaTzv-E/pub?output=csv",
+    "backupData": true,
+    "cacheTimeout": 300000,
+    "fields": {
+      "required": ["title", "organizer", "category"],
+      "optional": ["description", "tags", "deadline", "grade", "format", "location", "fee", "featured", "link"]
+    }
+  },
+  "categories": {
+    "contest": {
+      "name": "コンテスト",
+      "icon": "🏆",
+      "color": "#EF4444",
+      "description": "各種コンテスト・コンペ"
+    },
+    "internship": {
+      "name": "インターンシップ",
+      "icon": "💼",
+      "color": "#3B82F6",
+      "description": "企業インターンシップ"
+    },
+    "volunteer": {
+      "name": "ボランティア",
+      "icon": "🤝",
+      "color": "#10B981",
+      "description": "社会貢献活動"
+    },
+    "study_abroad": {
+      "name": "留学",
+      "icon": "✈️",
+      "color": "#8B5CF6",
+      "description": "海外留学プログラム"
+    },
+    "research": {
+      "name": "研究",
+      "icon": "🔬",
+      "color": "#F59E0B",
+      "description": "研究プロジェクト"
+    },
+    "startup": {
+      "name": "起業",
+      "icon": "🚀",
+      "color": "#EC4899",
+      "description": "起業・創業支援"
+    }
+  },
+  "filters": {
+    "grade": {
+      "高校生": "高校生向け",
+      "大学生": "大学生向け", 
+      "大学院生": "大学院生向け",
+      "全学年": "すべての学年向け"
+    },
+    "format": {
+      "オンライン": "オンライン開催",
+      "対面": "対面開催",
+      "ハイブリッド": "ハイブリッド開催"
+    }
+  }
+}

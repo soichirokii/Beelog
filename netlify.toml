@@ -1,0 +1,43 @@
+# 自動デプロイ設定ファイル
+# このファイルがあると、GitHubリポジトリにプッシュされた時に自動的にデプロイされる
+
+[build]
+  # ビルドコマンド（静的サイトなので、単にコピーするだけ）
+  command = "echo 'Building static site...' && cp -r . dist/"
+  
+  # 公開ディレクトリ
+  publish = "."
+
+[build.environment]
+  # Node.jsのバージョン
+  NODE_VERSION = "18"
+
+# ヘッダー設定（キャッシュ制御）
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    
+[[headers]]
+  for = "*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    
+[[headers]]
+  for = "*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# リダイレクト設定
+[[redirects]]
+  from = "/old-path"
+  to = "/new-path"
+  status = 301
+
+# 基本的なセキュリティ設定
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

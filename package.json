@@ -1,0 +1,33 @@
+{
+  "name": "bee-log-static",
+  "version": "1.0.0",
+  "description": "BEE Log - 課外活動検索プラットフォーム（静的サイト版）",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "echo 'Deploy to Netlify directly from Git'",
+    "design": "node dev-server.js & echo 'Open http://localhost:3000/?dev=true for design tools'"
+  },
+  "keywords": [
+    "student-activities",
+    "extracurricular",
+    "search-platform",
+    "static-site",
+    "netlify"
+  ],
+  "author": "BEE Log Team",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/bee-log.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/bee-log/issues"
+  },
+  "homepage": "https://bee-log.netlify.app"
+}
