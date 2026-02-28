@@ -2,8 +2,6 @@
 # このファイルがあると、GitHubリポジトリにプッシュされた時に自動的にデプロイされる
 
 [build]
-  # ビルドコマンド（静的サイトなので、単にコピーするだけ）
-  command = "echo 'Building static site...' && cp -r . dist/"
   
   # 公開ディレクトリ
   publish = "."
